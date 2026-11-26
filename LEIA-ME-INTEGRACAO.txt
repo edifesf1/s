@@ -10,7 +10,7 @@ MUDANCA DESTA VERSAO
 - Se o arquivo ja for uma playlist HLS iniciada por #EXTM3U, o proprio arquivo e usado como manifesto.
 
 EXEMPLO
-https://edifesf1.github.io/s/#https://raw.githubusercontent.com/edifesf1/r/main/linksm3u8/cnn_portugal.m3u8
+https://edifesf1.github.io/s/?#?url=https://raw.githubusercontent.com/edifesf1/r/main/linksm3u8/cnn_portugal.m3u8
 
 O arquivo cnn_portugal.m3u8 atualmente contem uma URL direta da transmissao CNN Portugal. O script resolve essa URL antes de iniciar o player.
 
